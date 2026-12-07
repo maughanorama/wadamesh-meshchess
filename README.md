@@ -90,19 +90,7 @@ wadamesh-meshchess/
 ├── preview.png       # Simulated UI contact sheet (docs only)
 ├── README.md
 └── LICENSE           # GNU GPL v3.0
-```
 
----
-
-## Submitting to the Official WADAMESH App Store
-
-1. Fork [`ALLFATHER-BV/wadamesh`](https://github.com/ALLFATHER-BV/wadamesh).
-2. Copy `meshchess.lua` and `meshchess.json` to `deploy/apps/meshchess/1.0/`.
-3. Add the entry to `deploy/apps/apps.json` and open a pull request:
-
-```json
-{"id":"meshchess","name":"Mesh Chess","ver":"1.0","desc":"Turn-based chess over MeshCore direct messages or local pass-and-play, with full rules and board sync.","icon":"game"}
-```
 
 ---
 
